@@ -1,1 +1,1 @@
-[Ideas for future versions](https://github.com/jipiboily/monologue/wiki/Ideas-for-future-versions)
+* [Ideas for future versions](https://github.com/jipiboily/monologue/wiki/Ideas-for-future-versions)
