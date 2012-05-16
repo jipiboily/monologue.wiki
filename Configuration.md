@@ -17,3 +17,4 @@
     Monologue.admin_force_ssl       = true # that can be set to false if you don't have SSL, but it is not recommended
     Monologue.posts_per_page      = 5 # OPTIONAL: number of posts per page on main page. It defaults to 10 currently
     Monologue.google_analytics_id  = "GA-CODE-HERE" # OPTIONAL: Your Google Analytics code should be here if you have one.
+    Monologue.layout               = "layouts/monologue/application" # set the layout you want to use if you want to use your main_app layout
