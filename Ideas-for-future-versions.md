@@ -4,7 +4,6 @@
 - plugins
 - themes (with Deface)
 
-- easy contact form for an about page
 - configurations in the database
 
 - multiple sites with only one intance?
