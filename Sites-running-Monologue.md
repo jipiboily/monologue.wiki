@@ -3,3 +3,4 @@
 * [opensourcesaguenay.org](http://opensourcesaguenay.org/)
 * [railsthemes.com/blog](https://railsthemes.com/blog)
 * [ecommerce-analytics.com/blog](http://ecommerce-analytics.com/blog/)
+* [www.pariday.com/blog/](http://www.pariday.com/blog/)
