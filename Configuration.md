@@ -24,4 +24,4 @@
 
 
     # Version 0.2.0+
-    Monologue.sidebar = ["latests_posts", "latests_tweets"]
+    Monologue.sidebar              = ["latests_posts", "latests_tweets"]   # this will add the latests posts and latests tweets in the right sidebar.
