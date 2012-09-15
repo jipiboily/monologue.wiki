@@ -21,3 +21,7 @@
 
     # Version 0.1.1+
     Monologue.layout               = "layouts/monologue/application" # set the layout you want to use if you want to use your main_app layout
+
+
+    # Version 0.2.0+
+    Monologue.sidebar = ["latests_posts", "latests_tweets"]
