@@ -1,5 +1,5 @@
 ## 0.2
-
+* Suggest another article once the end have been reached (see issue #26) 
 ## 0.3
 
 ## future
