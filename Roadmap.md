@@ -1,5 +1,6 @@
 ## 0.2
-* Suggest another article once the end have been reached (see issue #26) 
+* Suggest another article once the end have been reached (see issue [#26](https://github.com/jipiboily/monologue/issues/26)) 
+
 ## 0.3
 
 ## future
