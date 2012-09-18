@@ -1,6 +1,8 @@
-# Now available
+## Now available
+
 None yet
-# Wishlist
+
+## Wishlist
 * Markdown editor
 * Auth (once removed from core)
 * easy contact form
