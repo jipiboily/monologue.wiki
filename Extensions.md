@@ -1,6 +1,6 @@
 ## Now available
 
-* Markdown editor (see issue [#36](https://github.com/jipiboily/monologue/issues/36))
+* [monologue-markdown](https://github.com/jipiboily/monologue-markdown): replace default WYSIWYG with EpicEditor, a Markdown editor.
 
 ## Wishlist
 
