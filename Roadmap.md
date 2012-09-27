@@ -9,6 +9,7 @@
 
 ## 0.3
 * UI to revert to revision X
+* Add images to blog content and image file manager (see issue [#61](https://github.com/jipiboily/monologue/issues/61)) 
 
 ## future (might be sooner than later (or not?) depending on demand)
 * UI to manage users
