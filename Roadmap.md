@@ -1,5 +1,5 @@
 ## 0.2
-* UI to manage users
+* UI to manage current user
 * Suggest another article once the end have been reached (see issue [#26](https://github.com/jipiboily/monologue/issues/26)) 
 * Archive page (see issue [#38](https://github.com/jipiboily/monologue/issues/38)) 
 * [DONE by [@msevestre](https://github.com/msevestre)] Add tags (or labels)
@@ -12,6 +12,7 @@
 * Add images to blog content and image file manager (see issue [#61](https://github.com/jipiboily/monologue/issues/61)) 
 
 ## future (might be sooner than later (or not?) depending on demand)
+* UI to manage users
 * Work on integration with apps using Devise
 * remove auth from core
 * search engine
