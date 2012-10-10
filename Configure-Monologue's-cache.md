@@ -22,7 +22,8 @@ There is now an optional auto-wipe after any save of published posts and also a 
 ### To enable wipe
 In `config/initializers/monologue.rb`, add:
 ```ruby
-Monologue::PageCache.wipe_enabled = true
+Monologue::PageCache.wipe_enabled = true # this alone will enable cache management's UI and rake task, but not automatic wipe after save.
+Monologue::PageCache.wipe_after_save = true # **needed** for automatic wipe after saving a published post.
 ```
 
 Make sure that `config.action_controller.page_cache_directory` in `config/environments/production.rb` is set to a safe directory to completely wipe. It will wipe the whole directory. Let me say this again: **it will wipe the whole directory**. It will not work with the Rails public directory, it must be any other directory.
