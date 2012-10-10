@@ -1,1 +1,1 @@
-## [WIKI IS HERE](https://github.com/jipiboily/monologue/wiki/_pages)
+## [Wiki is here...](https://github.com/jipiboily/monologue/wiki/_pages)
