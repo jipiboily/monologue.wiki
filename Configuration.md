@@ -31,6 +31,7 @@ In `config/initializers/monologue.rb`:
     Monologue.linkedin_url         = "http://www.linkedin.com/in/jipiboily" # if set, will enable Linked In icon and link to this URL.
     Monologue.github_username      = "http://github.com/jipiboily"  # if set, will enable Github icon and link to this URL.
     Monologue.gauge_analytics_site_id = "your-gaug.es-id-here" # add your [Gaug.es](http://get.gaug.es/) id here to enable it.
+    Monologue.facebook_logo           = 'logo.png'  # used in the open graph protocol to display an image when a post is liked
 
 ### Also, starting from 0.2, you might need to configure some cache stuff here.
 
