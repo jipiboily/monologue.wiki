@@ -40,3 +40,10 @@ bundle exec rake monologue:cache:wipe
 ```
 
 I suggest the great [whenever](https://github.com/javan/whenever) gem to set it as a cron job.
+
+# IMPORTANT for root mounted Monologue instances
+**IMPORTANT**: if monologue is mounted at root ("/"), you must also add that in your `routes.rb` file, before the monologue mount:
+
+```ruby
+root to: 'monologue/posts#index'
+```
