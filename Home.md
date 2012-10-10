@@ -1,7 +1,1 @@
-* [Configure Monologue](https://github.com/jipiboily/monologue/wiki/Configuration)
-* [Customize your Monologue](https://github.com/jipiboily/monologue/wiki/Customizations)
-* [Roadmap](https://github.com/jipiboily/monologue/wiki/Roadmap)
-* [Ideas for future versions](https://github.com/jipiboily/monologue/wiki/Ideas-for-future-versions)
-* [Extensions (and wishlist)](https://github.com/jipiboily/monologue/wiki/Extensions)
-* [Sites running Monologue](https://github.com/jipiboily/monologue/wiki/Sites-running-Monologue)
-* [Add a locale to Monologue](https://github.com/jipiboily/monologue/wiki/Add-a-locale)
+# [WIKI IS HERE](https://github.com/jipiboily/monologue/wiki/_pages)
