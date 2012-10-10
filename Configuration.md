@@ -2,9 +2,9 @@
 
 ## Initializer sample
 
-    # config/initializers/monologue.rb
+In `config/initializers/monologue.rb`:
 
-    # Version 0.1.0+
+## Version 0.1.0+
     Monologue.site_name            = "This is my blog"
     Monologue.site_subtitle        = "I write about..."
     Monologue.site_url             = "http://example.com"
@@ -19,11 +19,11 @@
     Monologue.posts_per_page      = 5 # OPTIONAL: number of posts per page on main page. It defaults to 10 currently
     Monologue.google_analytics_id  = "GA-CODE-HERE" # OPTIONAL: Your Google Analytics code should be here if you have one.
 
-    # Version 0.1.1+
+## Version 0.1.1+
     Monologue.layout               = "layouts/monologue/application" # set the layout you want to use if you want to use your main_app layout
 
 
-    # Version 0.2.0+
+## Version 0.2.0+
     Monologue.sidebar              = ["latests_posts", "latests_tweets"]   # this will add the latests posts and latests tweets in the right sidebar.
     Monologue.show_rss_icon        = true # will show the RSS icon (with link) in the header)
     Monologue.facebook_url         = "https://www.facebook.com/jipiboilycom" # if set, this will enable Facebook icon and link it to your Facebook page.
@@ -32,5 +32,6 @@
     Monologue.github_username      = "http://github.com/jipiboily"  # if set, will enable Github icon and link to this URL.
     Monologue.gauge_analytics_site_id = "your-gaug.es-id-here" # add your [Gaug.es](http://get.gaug.es/) id here to enable it.
 
-    ## Also, starting from 0.2, you might need to configure some cache stuff here.
-    [See wiki here.](https://github.com/jipiboily/monologue/wiki/Configure-Monologue's-cache)
+### Also, starting from 0.2, you might need to configure some cache stuff here.
+
+[See wiki here.](https://github.com/jipiboily/monologue/wiki/Configure-Monologue's-cache)
