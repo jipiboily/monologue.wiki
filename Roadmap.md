@@ -1,9 +1,5 @@
 ## 0.2
-* [DONE] ~~UI to manage current user~~
-* [DONE by [@msevestre]~~(https://github.com/msevestre)] Add tags (or labels)~~
-* [DONE] ~~There is now a sidebar: you can put the latest posts, tweets or whatever you want! Kinda simple system but efficient enough for now.~~
-* [DONE] ~~front page articles are now more cleverly truncated~~
-* [DONE] ~~Add a few Deface hooks to help small customizations~~
+All done, see [CHANGELOG](https://github.com/jipiboily/monologue/blob/master/CHANGELOG.md)
 
 ## 0.3
 * Suggest another article once the end have been reached (see issue [#26](https://github.com/jipiboily/monologue/issues/26)) 
