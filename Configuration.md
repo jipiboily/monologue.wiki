@@ -24,7 +24,7 @@ In `config/initializers/monologue.rb`:
 
 
 ## Version 0.2.0+
-    Monologue.sidebar              = ["latests_posts", "latests_tweets"]   # this will add the latests posts and latests tweets in the right sidebar.
+    Monologue.sidebar              = ["latest_posts", "latest_tweets"]   # this will add the latests posts and latests tweets in the right sidebar.
     Monologue.show_rss_icon        = true # will show the RSS icon (with link) in the header)
     Monologue.facebook_url         = "https://www.facebook.com/jipiboilycom" # if set, this will enable Facebook icon and link it to your Facebook page.
     Monologue.google_plus_account_url = "https://plus.google.com/115273180419164295760/posts" # if set, this will enable Google+ icon and link it to that URL.
