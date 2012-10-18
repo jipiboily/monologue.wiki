@@ -5,3 +5,4 @@
 * [ecommerce-analytics.com/blog](http://ecommerce-analytics.com/blog/)
 * [www.pariday.com/blog/](http://www.pariday.com/blog/)
 * [sparts.ro/blog/](http://sparts.ro/blog/)
+* [raiseyourflag.com/blog/](https://raiseyourflag.com/blog/)
