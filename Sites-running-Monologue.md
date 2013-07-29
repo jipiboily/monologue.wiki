@@ -7,3 +7,4 @@
 * [sparts.ro/blog/](http://sparts.ro/blog/)
 * [raiseyourflag.com/blog/](https://raiseyourflag.com/blog/)
 * [developerdan.com/blog](http://developerdan.com/blog)
+* [follower.io/blog](https://follower.io/blog)
