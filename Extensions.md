@@ -4,7 +4,7 @@
 
 ## Wishlist
 
+* monologue-pages (to add a few static pages easily, but not as powerful as a CMS)
 * Auth (once removed from core)
 * easy contact form
 * sitemap generator
-* monologue-pages (to add a few static pages easily, but not as powerful as a CMS)
