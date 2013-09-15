@@ -4,7 +4,7 @@ Previous versions: [CHANGELOG](https://github.com/jipiboily/monologue/blob/maste
 * Rails 4 support
 * ?
 
-## future (might be sooner than later (or not?) depending on demand)
+## future...maybe!
 * installation script to ease the first installation and maybe the upgrades
 * UI to manage users
 * Work on integration with apps using Devise
