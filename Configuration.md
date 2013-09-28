@@ -4,6 +4,50 @@
 
 In `config/initializers/monologue.rb`:
 
+## Version 0.4.X+
+
+Major and important change starting with Monologue 0.4.0, configurations will be done with a config block. You need to change your previous configuration. It should not be a big deal. Here is an example (taken from the dummy app):
+
+```ruby
+Monologue.config do |config|
+  config.site_name = "@jipiboily / Jean-Philippe Boily"
+  config.site_subtitle = "my own place online"
+  config.site_url = "http://jipiboily.com"
+
+  config.meta_description = "This is my personal blog about Rails, Monologue, programming, etconfig..."
+  config.meta_keyword = "rails, programming, monologue, ruby"
+
+  config.admin_force_ssl = false
+  config.posts_per_page = 10
+
+  config.disqus_shortname = "jipiboily"
+
+  # LOCALE
+  config.twitter_locale = "en" # "fr"
+  config.facebook_like_locale = "en_US" # "fr_CA"
+  config.google_plusone_locale = "en"
+
+  # config.layout               = "layouts/application"
+
+  # ANALYTICS
+  # config.gauge_analytics_site_id = "YOUR COGE FROM GAUG.ES"
+  # config.google_analytics_id = "YOUR GA CODE"
+
+  config.sidebar = ["latest_posts", "latest_tweets", "categories", "tag_cloud"]
+
+
+  #SOCIAL
+  config.twitter_username = "jipiboily"
+  config.facebook_url = "https://www.facebook.com/jipiboily"
+  config.facebook_logo = 'logo.png'
+  config.google_plus_account_url = "https://plus.google.com/u/1/115273180419164295760/posts"
+  config.linkedin_url = "http://www.linkedin.com/in/jipiboily"
+  config.github_username = "jipiboily"
+  config.show_rss_icon = true
+
+end
+```
+
 ## Version 0.2.0+
     Monologue.sidebar              = ["latest_posts", "latest_tweets"]   # this will add the latests posts and latests tweets in the right sidebar.
     Monologue.show_rss_icon        = true # will show the RSS icon (with link) in the header)
