@@ -1,4 +1,4 @@
-** IMPORTANT: This is for Monologue BEFORE 0.4. Do not use this with 0.4 & up**
+**IMPORTANT: This is for Monologue BEFORE 0.4. Do not use this with 0.4 & up**
 
 ## Using page caching with Monologue
 
