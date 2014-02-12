@@ -1,3 +1,5 @@
+** IMPORTANT: This is for Monologue BEFORE 0.4. Do not use this with 0.4 & up**
+
 ## Using page caching with Monologue
 
 You've been able to turn on page caching with Monologue since the first release (0.1), but you now need a few more configurations to enable it starting with 0.2. Also, it now comes bundled with a smarter use of page caching, still not rocket science, but that could help for a lot of people.
