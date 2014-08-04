@@ -7,7 +7,6 @@ Here are some sites running Monologue. There are obviously much more:
 * [ecommerce-analytics.com/blog](http://ecommerce-analytics.com/blog/)
 * [www.pariday.com/blog/](http://www.pariday.com/blog/)
 * [sparts.ro/blog/](http://sparts.ro/blog/)
-* [raiseyourflag.com/blog/](https://raiseyourflag.com/blog/)
 * [developerdan.com/blog](http://developerdan.com/blog)
 * [follower.io/blog](https://follower.io/blog)
 * [ABC Active Memory: Brain Training Blog](https://activememory.com/blog) (from Australian Broadcasting Corporation)
