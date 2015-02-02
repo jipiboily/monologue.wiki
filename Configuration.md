@@ -10,17 +10,17 @@ Major and important change starting with Monologue 0.4.0, configurations will be
 
 ```ruby
 Monologue.config do |config|
-  config.site_name = "@jipiboily / Jean-Philippe Boily"
+  config.site_name = "My blog"
   config.site_subtitle = "my own place online"
-  config.site_url = "http://jipiboily.com"
+  config.site_url = "http://example.com"
 
-  config.meta_description = "This is my personal blog about Rails, Monologue, programming, etconfig..."
-  config.meta_keyword = "rails, programming, monologue, ruby"
+  config.meta_description = "This is my blog about..."
+  config.meta_keyword = "music, fun"
 
   config.admin_force_ssl = false
   config.posts_per_page = 10
 
-  config.disqus_shortname = "jipiboily"
+  config.disqus_shortname = "my_disqus_shortname"
 
   # LOCALE
   config.twitter_locale = "en" # "fr"
@@ -37,12 +37,12 @@ Monologue.config do |config|
 
 
   #SOCIAL
-  config.twitter_username = "jipiboily"
-  config.facebook_url = "https://www.facebook.com/jipiboily"
+  config.twitter_username = "myhandle"
+  config.facebook_url = "https://www.facebook.com/myhandle"
   config.facebook_logo = 'logo.png'
-  config.google_plus_account_url = "https://plus.google.com/u/1/115273180419164295760/posts"
-  config.linkedin_url = "http://www.linkedin.com/in/jipiboily"
-  config.github_username = "jipiboily"
+  config.google_plus_account_url = "https://plus.google.com/u/1/.../posts"
+  config.linkedin_url = "http://www.linkedin.com/in/myhandle"
+  config.github_username = "myhandle"
   config.show_rss_icon = true
 
 end
@@ -51,10 +51,10 @@ end
 ## Version 0.2.0+
     Monologue.sidebar              = ["latest_posts", "latest_tweets"]   # this will add the latests posts and latests tweets in the right sidebar.
     Monologue.show_rss_icon        = true # will show the RSS icon (with link) in the header)
-    Monologue.facebook_url         = "https://www.facebook.com/jipiboilycom" # if set, this will enable Facebook icon and link it to your Facebook page.
-    Monologue.google_plus_account_url = "https://plus.google.com/115273180419164295760/posts" # if set, this will enable Google+ icon and link it to that URL.
-    Monologue.linkedin_url         = "http://www.linkedin.com/in/jipiboily" # if set, will enable Linked In icon and link to this URL.
-    Monologue.github_username      = "http://github.com/jipiboily"  # if set, will enable Github icon and link to this URL.
+    Monologue.facebook_url         = "https://www.facebook.com/myhandle" # if set, this will enable Facebook icon and link it to your Facebook page.
+    Monologue.google_plus_account_url = "https://plus.google.com/.../posts" # if set, this will enable Google+ icon and link it to that URL.
+    Monologue.linkedin_url         = "http://www.linkedin.com/in/myhandle" # if set, will enable Linked In icon and link to this URL.
+    Monologue.github_username      = "http://github.com/myhandle"  # if set, will enable Github icon and link to this URL.
     Monologue.gauge_analytics_site_id = "your-gaug.es-id-here" # add your [Gaug.es](http://get.gaug.es/) id here to enable it.
     Monologue.facebook_logo           = 'logo.png'  # used in the open graph protocol to display an image when a post is liked
 
