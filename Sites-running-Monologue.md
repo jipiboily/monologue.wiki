@@ -9,3 +9,4 @@ Here are some sites running Monologue. There are obviously much more:
 * [developerdan.com/blog](http://developerdan.com/blog)
 * [follower.io/blog](https://follower.io/blog)
 * [ABC Active Memory: Brain Training Blog](https://activememory.com/blog) (from Australian Broadcasting Corporation)
+* [travelenvy.com/blog](https://travelenvy.com/blog)
